@@ -1,0 +1,2 @@
+"""Geo diagnosis module."""
+
