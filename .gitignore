@@ -1,0 +1,9 @@
+# eo-doc local state
+eo-doc/.sync-cursor
+
+# eo-project vault link
+eo-doc/vault
+
+# local agent state
+.agents/
+.codex/
